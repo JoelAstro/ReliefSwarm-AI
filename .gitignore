@@ -1,0 +1,26 @@
+# Environments & secrets
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+env/
+
+# SQLite databases
+*.db
+*.db-wal
+*.db-shm
+*.sqlite*
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Frontend build & dependencies
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# Local check logs
+live_check_output.txt
